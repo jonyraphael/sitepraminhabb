@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pra você 💜</title>
+<link rel="stylesheet" href="b.css">
+</head>
+
+<body>
+
+<div class="conteudo">
+
+<h1 class="titulo">Eu te amo 💜</h1>
+
+<!-- PLAYER -->
+<div class="player-spotify">
+
+    <img id="capaMusica" class="capa" src="">
+    <h3 id="nomeMusica"></h3>
+
+    <input type="range" id="progresso" value="0" onchange="mudarTempo()">
+
+    <div class="controles">
+        <button onclick="anterior()">⏮</button>
+        <button id="btnPlay" class="play" onclick="playPause()">▶</button>
+        <button onclick="proxima()">⏭</button>
+    </div>
+
+</div>
+
+<audio id="audio"></audio>
+
+<!-- TIMER -->
+<div class="timer">
+
+    <div>
+        <span id="dias">0</span>
+        <p>Dias</p>
+    </div>
+
+    <div>
+        <span id="horas">0</span>
+        <p>Horas</p>
+    </div>
+
+    <div>
+        <span id="minutos">0</span>
+        <p>Min</p>
+    </div>
+
+    <div>
+        <span id="segundos">0</span>
+        <p>Seg</p>
+    </div>
+
+</div>
+
+<div class="frase-amor">
+💜 Cada segundo ao seu lado vale a pena 💜
+</div>
+
+<!-- CARTA -->
+
+<div class="carta">
+
+    <div class="bloco-amor">
+        <p>Eu amo o seu sorriso, ele ilumina tudo 💜</p>
+        <img src="sorriso.jpeg">
+    </div>
+
+    <div class="bloco-amor">
+        <p>Eu amo o seu cabelo, cada detalhe seu 💜</p>
+        <img src="cabelo.jpeg">
+    </div>
+
+    <div class="bloco-amor">
+        <p>Eu amo suas unhas, acho elas lindas 💜</p>
+        <img src="unhas.jpeg">
+    </div>
+
+    <div class="bloco-amor">
+        <p>Eu amo tudo em você, sem exceção 💜</p>
+        <img src="princesa.jpeg">
+    </div>
+
+</div>
+
+<!-- GALERIA -->
+
+<h2 class="titulo-galeria">
+Alguns dos meus momentos favoritos com você 💜
+</h2>
+
+<div class="galeria">
+
+    <img src="gi1.jpeg">
+    <img src="gi3.jpeg">
+    <img src="gi4.jpeg">
+    <img src="gi5.jpeg">
+    <img src="gi6.jpeg">
+    <img src="gi8.jpeg">
+    <img src="gi9.jpeg">
+    <img src="gi12.jpeg">
+    <img src="gi13.jpeg">
+    <img src="gi14.jpeg">
+    <img src="gi15.jpeg">
+    <img src="gi16.jpeg">
+    <img src="gi17.jpeg">
+    <img src="gi18.jpeg">
+    <img src="gi19.jpeg">
+    <img src="gi20.jpg">
+    <img src="gi21.jpeg">
+    <img src="gi22.jpeg">
+    <img src="gi23.jpeg">
+    <img src="gi24.jpeg">
+    <img src="gi25.jpeg">
+    <img src="gi26.jpeg">
+    <img src="gi27.jpeg">
+    <img src="gi28.jpeg">
+    
+
+</div>
+
+<!-- VIDEOS -->
+
+<h2 class="titulo-galeria">
+meus vídeos favoritos
+</h2>
+
+<div class="videos">
+
+    <video controls src="videogi1.mp4"></video>
+
+    <video controls src="videogi2.mp4"></video>
+
+    <video controls src="videogi3.mp4"></video>
+
+
+</div>
+
+<!-- FINAL -->
+
+<!-- FINAL -->
+
+<div class="mensagem-final">
+
+    <h2>Obrigado por existir 💜</h2>
+
+    <p>
+        Independente do que aconteça,
+        você sempre será uma das pessoas
+        mais importantes da minha vida.
+    </p>
+
+    <button class="btn-final" onclick="mostrarFinal()">
+        💜 Última surpresa 💜
+    </button>
+
+</div>
+
+<!-- POPUP -->
+
+<div id="final" class="hidden final">
+
+    <div class="caixa-final">
+
+        <button class="btn-fechar" onclick="fecharFinal()">
+            ✖
+        </button>
+
+        <h1>💜 Para você 💜</h1>
+
+        <p>
+          Oi minha princesaaa, fiz esse site pra te lembrar o quanto você é especial pra mim, eu não sou um cara que sabe fazer cartas bonitas
+          nem outras coisas especiais, mas site você sabe que o pai manja😎, bom, você sabe que eu te amo muito né? não importa o local, a hora e o dia, vc sabe 
+          que eu sempre escolho estar com você minha princesa. Sei que a gente passa por momentos difícies também, que eu quero muitas mudanças rápidas etc, mas fica tranquila tá bom? eu sei que as coisas que me incomodam, você não faz por mal, você é uma pessoa incrível e não tem culpa de ter um cara que liga tanto pra essas coisas, tá bom?
+          o que importa é a gente superar juntos e continuar sendo o top 1 do ISERJ 😝😝
+        </p>
+
+        <p>
+            Você não tem noção do quanto eu te amo, de verdade, obrigado por ter aparecido na minha vida 💜
+        </p>
+
+        <p>
+            Eu te amo hoje,
+            amanhã e todos os dias. 💜
+        </p>
+
+        <h2>✨ BBzuda ✨</h2>
+
+    </div>
+
+</div>
+
+<div class="coracoes"></div>
+
+<script src="c.js"></script>
+
+<div id="final" class="hidden final">
+
+    <div class="caixa-final">
+
+        <button class="btn-fechar" onclick="fecharFinal()">
+            Fechar ✖
+        </button>
+
+        <h1>💜 Para você 💜</h1>
+
+        <p>
+            Você é a melhor coisa da minha vida 💜
+        </p>
+
+    </div>
+
+</div>
+
+<div id="final" class="hidden final" onclick="fecharFinal()"></div>
+
+</body>
+</html>
